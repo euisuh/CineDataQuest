@@ -2,6 +2,8 @@ from datetime import datetime, timedelta
 import random
 import string
 
+random.seed(42)  # fixed seed: createDB.ipynb output is reproducible
+
 def read_names_from_file(file_path):
     with open(file_path, 'r') as file:
         content = file.read()
