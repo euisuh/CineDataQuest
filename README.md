@@ -1,5 +1,7 @@
 # CineDataQuest
 
+> Early project (2024): SQL practice project (ROLAP schema and queries over synthetic cinema data). Kept for reference; not maintained.
+
 CineDataQuest is my ticket to cinematic data analysis. Delve into ticket sales, movie preferences, and more as I showcase my SQL skills in this practice portfolio project. Lights, camera, data!
 
 ![cover](cover.jpg)
